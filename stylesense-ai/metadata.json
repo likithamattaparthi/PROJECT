@@ -1,0 +1,8 @@
+
+{
+  "name": "StyleSense AI",
+  "description": "A sophisticated generative AI fashion recommendation system that provides personalized outfit suggestions, visual style analysis, and real-time trend insights using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
